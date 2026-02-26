@@ -115,8 +115,8 @@ The contact form is configured for Netlify Forms. To enable:
 ## 📍 Business Information
 
 - **Location**: Kenyatta University, KM Market, Transformer, at Frankey's Cyber
-- **Phone**: +254 700 000 000
-- **Email**: info@sasaflex.com
+- **Phone**: +254758314508
+- **Email**: sasaflexrepairs@gmail.com
 - **Hours**: Mon-Sat: 8:00 AM - 8:00 PM, Sun: 10:00 AM - 6:00 PM
 
 ## 🎯 Services Offered
@@ -191,8 +191,8 @@ This is a custom business website. For changes or updates, contact the developme
 ## 🆘 Support
 
 For technical issues or questions:
-- Email: info@sasaflex.com
-- Phone: +254 700 000 000
+- Email: sasaflexrepairs@gmail.com
+- Phone: +254758314508
 
 ---
 

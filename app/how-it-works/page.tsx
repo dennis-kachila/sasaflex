@@ -50,7 +50,7 @@ export default function HowItWorksPage() {
                   </li>
                   <li className="flex items-start">
                     <span className="text-[#00ee71] mr-2">✓</span>
-                    <span><strong>Call Us:</strong> Speak with our team at +254 700 000 000</span>
+                    <span><strong>Call Us:</strong> Speak with our team at +254758314508</span>
                   </li>
                   <li className="flex items-start">
                     <span className="text-[#00ee71] mr-2">✓</span>

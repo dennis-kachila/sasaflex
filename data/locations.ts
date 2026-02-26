@@ -13,8 +13,8 @@ export interface Location {
 export const location: Location = {
   name: "SasaFlex Electronics Repair",
   address: "Kenyatta University, KM Market, Transformer, at Frankey's Cyber",
-  phone: "+254 700 000 000",
-  email: "info@sasaflex.com",
+  phone: "+254758314508",
+  email: "sasaflexrepairs@gmail.com",
   hours: "Mon-Sat: 8:00 AM - 8:00 PM, Sun: 10:00 AM - 6:00 PM",
   coordinates: {
     lat: -1.1718,

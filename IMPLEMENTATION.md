@@ -242,8 +242,8 @@ npm run lint         # Check code quality
 ## 📞 Business Information Configured
 
 **Location**: Kenyatta University, KM Market, Transformer, at Frankey's Cyber
-**Phone**: +254 700 000 000 (UPDATE BEFORE DEPLOYMENT)
-**Email**: info@sasaflex.com (UPDATE BEFORE DEPLOYMENT)
+**Phone**: +254758314508 ✅
+**Email**: sasaflexrepairs@gmail.com ✅
 **Hours**: Mon-Sat 8AM-8PM, Sun 10AM-6PM
 
 ---

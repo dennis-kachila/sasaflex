@@ -134,8 +134,8 @@ export default function Home() {
             <Link href="/contact" className="btn-primary text-lg px-8 py-4">
               Get Free Quote Now
             </Link>
-            <a href="tel:+254700000000" className="btn-secondary text-lg px-8 py-4">
-              Call Us: +254 700 000 000
+            <a href="tel:+254758314508" className="btn-secondary text-lg px-8 py-4">
+              Call Us: +254758314508
             </a>
           </div>
         </div>

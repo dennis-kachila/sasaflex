@@ -15,8 +15,8 @@ Before deploying, update these files with your actual business information:
 export const location: Location = {
   name: "SasaFlex Electronics Repair",
   address: "Kenyatta University, KM Market, Transformer, at Frankey's Cyber",
-  phone: "+254 XXX XXX XXX",  // ← UPDATE THIS
-  email: "info@sasaflex.com",  // ← UPDATE THIS
+  phone: "+254758314508",  // ✅ UPDATED
+  email: "sasaflexrepairs@gmail.com",  // ✅ UPDATED
   hours: "Mon-Sat: 8:00 AM - 8:00 PM, Sun: 10:00 AM - 6:00 PM",
   // Update coordinates for accurate map location
   coordinates: {
